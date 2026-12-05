@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e91e63">
+  <meta name="description" content="NATHY AI — sua assistente inteligente.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <title>NATHY AI</title>
+</head>
+<body>
+  <header class="topbar">
+    <button class="menu-button" id="menuButton" aria-label="Abrir menu">☰</button>
+    <div class="brand"><span class="brand-mark">N</span><span>NATHY <b>AI</b></span></div>
+    <span class="status">BETA</span>
+  </header>
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <p class="menu-label">MENU PRINCIPAL</p>
+      <button class="nav-item active" data-page="inicio">⌂ <span>Início</span></button>
+      <button class="nav-item" data-page="chat">✦ <span>NATHY CHAT</span></button>
+      <button class="nav-item" data-page="modulos">▦ <span>Meus módulos</span></button>
+      <button class="nav-item" data-page="historia">♡ <span>Nossa história</span></button>
+      <div class="sidebar-bottom"><small>Uma ideia que ganha vida.</small><b>NATHY AI © 2026</b></div>
+    </aside>
+    <main class="content">
+      <section class="page active" id="inicio">
+        <div class="hero">
+          <p class="eyebrow">BEM-VINDA AO SEU ESPAÇO</p>
+          <h1>Olá! 💗</h1>
+          <p class="hero-copy">Um mundo de ideias, ferramentas e possibilidades está começando aqui.</p>
+          <button class="primary" data-go="chat">Conversar com a NATHY <span>→</span></button>
+          <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
+        </div>
+        <div class="section-heading"><div><p class="eyebrow">SEU UNIVERSO</p><h2>Explore a NATHY AI</h2></div></div>
+        <div class="cards">
+          <article class="feature-card"><span class="card-icon">✦</span><h3>NATHY CHAT</h3><p>Seu espaço de conversa e ideias.</p></article>
+          <article class="feature-card"><span class="card-icon">▧</span><h3>NATHY PHOTO</h3><p>Ferramentas para seu universo fotográfico.</p></article>
+          <article class="feature-card"><span class="card-icon">♡</span><h3>NATHY LOVE</h3><p>Ideias para carinho e conexão.</p></article>
+        </div>
+        <p class="notice">Protótipo inicial: algumas áreas são apenas demonstrativas e ainda não estão conectadas a serviços.</p>
+      </section>
+      <section class="page" id="chat">
+        <p class="eyebrow">SUA ASSISTENTE</p><h1>NATHY CHAT</h1>
+        <div class="chat-panel"><div class="bubble bot">Oi! 💗 Eu sou a NATHY. Esta é a tela inicial do chat. A conexão com inteligência artificial será adicionada em uma etapa futura.</div><div class="chat-placeholder">A conversa com IA ainda não está ativada.</div></div>
+      </section>
+      <section class="page" id="modulos">
+        <p class="eyebrow">FERRAMENTAS E EXPERIÊNCIAS</p><h1>Meus módulos</h1>
+        <div class="module-grid">
+          <div class="module">📸 <b>NATHY PHOTO</b><small>Fotografia e edição</small></div>
+          <div class="module">🐎 <b>NATHY COUNTRY</b><small>Cultura country e cavalos</small></div>
+          <div class="module">🎨 <b>NATHY DESIGN</b><small>Criações e artes</small></div>
+          <div class="module">📚 <b>NATHY EDU</b><small>Aprendizado e estudos</small></div>
+          <div class="module">💼 <b>NATHY BUSINESS</b><small>Vendas e organização</small></div>
+          <div class="module">♡ <b>NATHY LOVE</b><small>Relacionamentos e carinho</small></div>
+        </div>
+        <p class="notice">Os módulos serão construídos e ativados aos poucos.</p>
+      </section>
+      <section class="page" id="historia">
+        <p class="eyebrow">POR TRÁS DO PROJETO</p><h1>Nossa história</h1>
+        <div class="story-card"><div class="story-heart">♡</div><h2>Uma ideia feita com propósito.</h2><p>A NATHY AI nasce do desejo de reunir ferramentas úteis, criatividade, conhecimento e acolhimento em um só lugar. Este espaço contará a história do projeto e poderá ser atualizado pela administração.</p></div>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

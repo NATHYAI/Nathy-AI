@@ -1,0 +1,10 @@
+{
+  "name": "NATHY AI",
+  "short_name": "NATHY AI",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0c0b10",
+  "theme_color": "#e91e63",
+  "description": "Sua assistente inteligente."
+}
